@@ -1,0 +1,14 @@
+# Everything the pipeline produces stays out of the repository - a run is
+# always reproducible from data/ and pipeline.py.
+warehouse.duckdb
+exports/
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# IDE
+.idea/
+.vscode/
